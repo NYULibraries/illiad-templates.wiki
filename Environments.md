@@ -1,0 +1,23 @@
+## Staging
+
+Windows Server 2012 R2
+
+IIS 8
+
+URL: http://dev.ill.library.nyu.edu
+
+## Production
+
+Windows Server 2012 R2
+
+IIS 8
+
+URL: http://ill.library.nyu.edu
+
+## QA
+
+The qa environment is a copy of the production environment and uses the same customizations.
+
+**Note:** This environment is not kept up-to-date with template changes since we have a dedicated staging environment.
+
+URL: http://ill.library.nyu.edu/illiad/testweb/illiad.dll
