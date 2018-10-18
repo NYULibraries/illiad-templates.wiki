@@ -16,6 +16,8 @@ IIS 8
 
 URL: http://ill.library.nyu.edu
 
+Deploys to D:/Inetpub/wwwroot/illiad via FTP
+
 ## QA
 
 The qa environment is a copy of the production environment and uses the same customizations.
