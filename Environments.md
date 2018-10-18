@@ -8,7 +8,7 @@ URL: http://dev.ill.library.nyu.edu
 
 Deploys to D:/Inetpub/wwwroot/illiad via FTP
 
-IIS is webserver
+IIS is webserver, restart with IISReset
 
 ## Production
 
@@ -20,5 +20,5 @@ URL: http://ill.library.nyu.edu
 
 Deploys to D:/Inetpub/wwwroot/illiad via FTP
 
-IIS is webserver
+IIS is webserver, restart with IISReset
 
