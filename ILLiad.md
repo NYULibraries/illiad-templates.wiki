@@ -1,5 +1,7 @@
 ILLiad is divided into four main components: the client, the user manager, the customization manager, and the web interface.
 
+NYU's ILLiad uses the [RemoteAuth](https://prometheus.atlas-sys.com/display/illiad/RemoteAuth+Authentication) authentication method via https://github.com/barnabyalter/illiad-pdsauth
+
 ## Staff Client
 
 The ILL staff uses this to process requests once they've come in. It is a Windows desktop application installed on staff workstations.

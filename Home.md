@@ -8,4 +8,5 @@ As you [have now read](ILLiad), ILLiad's web interface has view templates in a p
 
 ## Roadmap
 
-- Re-architect for Bootstrap 3
+- Factor out custom static-page generator in favor or Jekyll, Hugo, etc.
+- Upgrade layout/styles with Material, Bootstrap, or something less out of date than Bootstrap 2.
