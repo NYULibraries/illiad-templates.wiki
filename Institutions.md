@@ -2,7 +2,7 @@
 
 ### Location the default web pages zip
 
-`C:\illiad\Setup\DLLUpdates\9.0.0.0\DefaultWebPages.zip`
+`D:\illiad\Setup\DLLUpdates\9.0.0.0\DefaultWebPages.zip`
 
 ### Extract the zip to a folder in the web root with the name of the NVGTC
 
