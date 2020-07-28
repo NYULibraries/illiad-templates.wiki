@@ -27,9 +27,9 @@ The Web Interface consists of a number of proprietary web forms with fields that
 
 Read up on the ILLiad wiki:
 
-- https://prometheus.atlas-sys.com/display/illiad/Creating+Custom+Request+Forms
-- https://prometheus.atlas-sys.com/display/illiad/Web+Interface
-- https://prometheus.atlas-sys.com/display/illiad/ILLiad+Default+Web+Pages
+- https://support.atlas-sys.com/hc/en-us/articles/360011807514-Creating-Custom-Request-Forms
+- https://support.atlas-sys.com/hc/en-us/sections/360002533613-Web-Interface
+- https://support.atlas-sys.com/hc/en-us/articles/360011908633-ILLiad-Default-Web-Pages
 
 **Note:** In the documentation pay close attention to _X_ and _Y_ variable placeholders and make sure you replace them with appropriate values.
 
